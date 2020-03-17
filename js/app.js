@@ -1,4 +1,3 @@
-import "jQuery";
 /**
  * Whether to use pjax page swithing
  * @type {boolean}
