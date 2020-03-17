@@ -1,3 +1,4 @@
+import "jQuery";
 /**
  * Whether to use pjax page swithing
  * @type {boolean}
@@ -532,7 +533,7 @@ $(function(){
         if (this.debug){
             console.log("SingApp: "
                     + message
-                    + " - " + arguments.callee.caller.toString().slice(0, 30).split('\n')[0]
+                    + " - " + arguments.toString().slice(0, 30).split('\n')[0]
                     + " - " + this.extractPageName(location.href)
             );
         }
