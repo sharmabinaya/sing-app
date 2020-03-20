@@ -2,5 +2,5 @@
 exclude: [_modules]
 
 keep_files:
-  -_modules/jquery/dist/jquery.min.js
+  - _modules/jquery/dist/jquery.min.js
 
