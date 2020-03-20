@@ -13,7 +13,7 @@ keep_files: [
 include: [
   "_modules/jquery/dist",
   "_modules/jquery-pjax",
-  "_modules/popper.js/dist/umd,
+  "_modules/popper.js/dist/umd",
   "_modules/bootstrap/dist/js",
   "_modules/bootstrap/js/dist",
   "_modules/jquery-slimscroll",
