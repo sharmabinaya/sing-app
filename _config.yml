@@ -1,5 +1,4 @@
 exclude: [_mdules],
-
 keep_files: [
   "_modules/jquery/dist/jquery.min.js",
   "_modules/jquery-pjax/jquery.pjax.js",
