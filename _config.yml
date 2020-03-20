@@ -5,4 +5,5 @@ exclude:
   - _modules/jasny-bootstrap/docs/customize.html
   - _modules/owl.carousel/docs_src/templates/pages/docs/dev-buildin-plugins.hbs
   - _modules/balanced-match/README.md
+  - _modules/brace-expansion/README.md
 
