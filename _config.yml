@@ -1,14 +1,3 @@
 keep_files: [./_modules/jquery/dist/jquery.min.js]
-include: [
-  "./_modules/jquery/dist",
-  "./_modules/jquery-pjax",
-  "./_modules/popper.js/dist/umd",
-  "./_modules/bootstrap/dist/js",
-  "./_modules/bootstrap/js/dist",
-  "./_modules/jquery-slimscroll",
-  "./_modules/widgster",
-  "./_modules/pace.js",
-  "./_modules/hammerjs",
-  "./_modules/jquery-hammerjs"
-]
+include: [./_modules/jquery/dist]
 
