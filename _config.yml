@@ -1,4 +1,4 @@
-exclude: [mdules]
+exclude: [modules]
 keep_files: [
   modules/jquery/dist/jquery.min.js,
   modules/jquery-pjax/jquery.pjax.js,
@@ -12,15 +12,15 @@ keep_files: [
   modules/jquery-hammerjs/jquery.hammer.js
 ]
 include: [
-  modules/jquery/dist/jquery.min.js,
-  modules/jquery-pjax/jquery.pjax.js,
-  modules/popper.js/dist/umd/popper.js,
-  modules/bootstrap/dist/js/bootstrap.js,
-  modules/bootstrap/js/dist/util.js,
-  modules/jquery-slimscroll/jquery.slimscroll.js,
-  modules/widgster/widgster.js,
-  modules/pace.js/pace.js,
-  modules/hammerjs/hammer.js,
-  modules/jquery-hammerjs/jquery.hammer.js
+  modules/jquery/dist,
+  modules/jquery-pjax,
+  modules/popper.js/dist/umd,
+  modules/bootstrap/dist/js,
+  modules/bootstrap/js/dist,
+  modules/jquery-slimscroll,
+  modules/widgster,
+  modules/pace.js,
+  modules/hammerjs,
+  modules/jquery-hammerjs
 ]
 
