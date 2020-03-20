@@ -1,5 +1,3 @@
-destination: https://flatlogic.github.io/sing-app/
-exclude: [modules]
 keep_files: [
   modules/jquery/dist/jquery.min.js,
   modules/jquery-pjax/jquery.pjax.js,
