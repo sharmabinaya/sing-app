@@ -1,6 +1,6 @@
 exclude: [_modules]
 
-source: dist
+source: ./dist
 
 include:
   - ./_modules/jquery/dist/
