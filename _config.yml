@@ -1,5 +1,7 @@
 exclude: [_modules]
 
+source: dist
+
 include:
   - ./_modules/jquery/dist/
 keep_files:
