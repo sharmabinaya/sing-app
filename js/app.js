@@ -1,4 +1,3 @@
-import "_modules/jquery/dist/jquery.min.js";
 /**
  * Whether to use pjax page swithing
  * @type {boolean}
