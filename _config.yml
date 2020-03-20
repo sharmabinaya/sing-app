@@ -1,6 +1,6 @@
 
 
-includes_dir: _modules
+include: [_modules]
 exclude:
   - _modules/jasny-bootstrap/docs/customize.html
 
