@@ -1,6 +1,7 @@
-
 exclude: [_modules]
 
+include:
+  - _modules/jquery/dist/
 keep_files:
   - _modules/jquery/dist/jquery.min.js
 
