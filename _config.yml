@@ -1,4 +1,4 @@
-keep_files: ./_modules/jquery/dist/jquery.min.js
+keep_files: [./_modules/jquery/dist/jquery.min.js]
 include: [
   "./_modules/jquery/dist",
   "./_modules/jquery-pjax",
