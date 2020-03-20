@@ -1,25 +1,25 @@
 keep_files: [
-  modules/jquery/dist/jquery.min.js,
-  modules/jquery-pjax/jquery.pjax.js,
-  modules/popper.js/dist/umd/popper.js,
-  modules/bootstrap/dist/js/bootstrap.js,
-  modules/bootstrap/js/dist/util.js,
-  modules/jquery-slimscroll/jquery.slimscroll.js,
-  modules/widgster/widgster.js,
-  modules/pace.js/pace.js,
-  modules/hammerjs/hammer.js,
-  modules/jquery-hammerjs/jquery.hammer.js
+  _modules/jquery/dist/jquery.min.js,
+  _modules/jquery-pjax/jquery.pjax.js,
+  _modules/popper.js/dist/umd/popper.js,
+  _modules/bootstrap/dist/js/bootstrap.js,
+  _modules/bootstrap/js/dist/util.js,
+  _modules/jquery-slimscroll/jquery.slimscroll.js,
+  _modules/widgster/widgster.js,
+  _modules/pace.js/pace.js,
+  _modules/hammerjs/hammer.js,
+  _modules/jquery-hammerjs/jquery.hammer.js
 ]
 include: [
-  modules/jquery/dist,
-  modules/jquery-pjax,
-  modules/popper.js/dist/umd,
-  modules/bootstrap/dist/js,
-  modules/bootstrap/js/dist,
-  modules/jquery-slimscroll,
-  modules/widgster,
-  modules/pace.js,
-  modules/hammerjs,
-  modules/jquery-hammerjs
+  _modules/jquery/dist,
+  _modules/jquery-pjax,
+  _modules/popper.js/dist/umd,
+  _modules/bootstrap/dist/js,
+  _modules/bootstrap/js/dist,
+  _modules/jquery-slimscroll,
+  _modules/widgster,
+  _modules/pace.js,
+  _modules/hammerjs,
+  _modules/jquery-hammerjs
 ]
 
