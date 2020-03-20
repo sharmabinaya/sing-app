@@ -1,6 +1,6 @@
-keep_files: [./_modules/jquery/dist/jquery.min.js]
 
-includes_dir: _modules/jquery/dist
+
+includes_dir: _modules
 exclude:
   - _modules/jasny-bootstrap/docs/customize.html
 
