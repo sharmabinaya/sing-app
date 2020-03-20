@@ -1,3 +1,6 @@
 keep_files: [./_modules/jquery/dist/jquery.min.js]
-include: [./_modules/jquery/dist]
+include: [
+  ./_modules
+  ./_modules/jquery/dist
+]
 
