@@ -20,35 +20,6 @@
             https://code.google.com/p/chromium/issues/detail?id=332189
             */
         </script>
-        <!-- Yandex.Metrika counter -->
-        <script type="text/javascript" >
-            (function (d, w, c) {
-                (w[c] = w[c] || []).push(function() {
-                    try {
-                        w.yaCounter49063493 = new Ya.Metrika({
-                            id:49063493,
-                            clickmap:true,
-                            trackLinks:true,
-                            accurateTrackBounce:true,
-                            webvisor:true
-                        });
-                    } catch(e) { }
-                });
-
-                var n = d.getElementsByTagName("script")[0],
-                    s = d.createElement("script"),
-                    f = function () { n.parentNode.insertBefore(s, n); };
-                s.type = "text/javascript";
-                s.async = true;
-                s.src = "https://mc.yandex.ru/metrika/watch.js";
-
-                if (w.opera == "[object Opera]") {
-                    d.addEventListener("DOMContentLoaded", f, false);
-                } else { f(); }
-            })(document, window, "yandex_metrika_callbacks");
-        </script>
-        <noscript><div><img src="https://mc.yandex.ru/watch/49063493" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-        <!-- /Yandex.Metrika counter -->
     </head>
     <body class="">
         <!--
@@ -61,7 +32,7 @@
             <!-- need this .js class to initiate slimscroll -->
             <div class="js-sidebar-content">
                 <header class="logo d-none d-md-block">
-                    <a href="https://flatlogic.com/templates/sing-app-html5-lite"><span>sing</span> app</a>
+                    <a href="https://demo.flatlogic.com/sing-app/"><span>sing</span> app</a>
                 </header>
                 <!-- seems like lots of recent admin template have this feature of user info in the sidebar.
                      looks good, so adding it and enhancing with notifications -->
@@ -647,7 +618,8 @@
                                         <span class="circle bg-primary mr-sm" style="font-size: 6px;"></span>
                                         Statistic <span class="fw-normal ml-xs">Light Blue</span>
                                     </h4>
-                                    <select class="selectpicker" data-style="btn-default" data-width="auto" tabindex="-1">
+                                    <select class="selectpicker" data-style="btn-default" data-width="auto" tabindex="-1"
+                                            id="simple-select">
                                         <option class="dropdown-item" value="1">Weekly</option>
                                         <option class="dropdown-item" value="2">Daily</option>
                                         <option class="dropdown-item" value="3">Monthly</option>
@@ -683,7 +655,8 @@
                                         <span class="circle bg-danger mr-sm" style="font-size: 6px;"></span>
                                         Statistic <span class="fw-normal ml-xs">Sing App</span>
                                     </h4>
-                                    <select class="selectpicker" data-style="btn-default" data-width="auto" tabindex="-1">
+                                    <select class="selectpicker" data-style="btn-default" data-width="auto" tabindex="-1"
+                                            id="simple-select">
                                         <option class="dropdown-item" value="1">Weekly</option>
                                         <option class="dropdown-item" value="2">Daily</option>
                                         <option class="dropdown-item" value="3">Monthly</option>
@@ -939,35 +912,36 @@
         </div>
 
         <!-- common libraries. required for every page-->
-        <script src="_modules/jquery/dist/jquery.min.js"></script>
-<!--        <script src="_modules/jquery-pjax/jquery.pjax.js"></script>-->
-<!--        <script src="_modules/popper.js/dist/umd/popper.js"></script>-->
-<!--        <script src="_modules/bootstrap/dist/js/bootstrap.js"></script>-->
-<!--        <script src="_modules/bootstrap/js/dist/util.js"></script>-->
-<!--        <script src="_modules/jquery-slimscroll/jquery.slimscroll.js"></script>-->
-<!--        <script src="_modules/widgster/widgster.js"></script>-->
-<!--        <script src="_modules/pace.js/pace.js" data-pace-options='{ "target": ".content-wrap", "ghostTime": 1000 }'></script>-->
-<!--        <script src="_modules/hammerjs/hammer.js"></script>-->
-<!--        <script src="_modules/jquery-hammerjs/jquery.hammer.js"></script>-->
+        <script src="node_modules/jquery/dist/jquery.min.js"></script>
+        <script src="node_modules/jquery-pjax/jquery.pjax.js"></script>
+        <script src="node_modules/popper.js/dist/umd/popper.js"></script>
+        <script src="node_modules/bootstrap/dist/js/bootstrap.js"></script>
+        <script src="node_modules/bootstrap/js/dist/util.js"></script>
+        <script src="node_modules/jquery-slimscroll/jquery.slimscroll.js"></script>
+        <script src="node_modules/widgster/widgster.js"></script>
+        <script src="node_modules/pace.js/pace.js" data-pace-options='{ "target": ".content-wrap", "ghostTime": 1000 }'></script>
+        <script src="node_modules/hammerjs/hammer.js"></script>
+        <script src="node_modules/jquery-hammerjs/jquery.hammer.js"></script>
+
 
         <!-- common app js -->
         <script src="js/settings.js"></script>
         <script src="js/app.js"></script>
 
         <!-- Page scripts -->
-<!--        <script src="_modules/flot.animator/jquery.flot.animator.min.js"></script>-->
-<!--        <script src="_modules/flot/jquery.flot.js"></script>-->
-<!--        <script src="_modules/flot-orderBars/js/jquery.flot.orderBars.js"></script>-->
-<!--        <script src="_modules/flot/jquery.flot.selection.js"></script>-->
-<!--        <script src="_modules/flot/jquery.flot.time.js"></script>-->
-<!--        <script src="_modules/flot/jquery.flot.pie.js"></script>-->
-<!--        <script src="_modules/flot/jquery.flot.stack.js"></script>-->
-<!--        <script src="_modules/flot/jquery.flot.crosshair.js"></script>-->
-<!--        <script src="_modules/flot/jquery.flot.symbol.js"></script>-->
-<!--        <script src="_modules/flot.dashes/jquery.flot.dashes.js"></script>-->
-<!--        <script src="_modules/jquery-sparkline/jquery.sparkline.js"></script>-->
-<!--        <script src="_modules/bootstrap_calendar/bootstrap_calendar/js/bootstrap_calendar.min.js"></script>-->
-<!--        <script src="_modules/bootstrap-select/dist/js/bootstrap-select.min.js"></script>-->
+        <script src="node_modules/flot.animator/jquery.flot.animator.min.js"></script>
+        <script src="node_modules/flot/jquery.flot.js"></script>
+        <script src="node_modules/flot-orderBars/js/jquery.flot.orderBars.js"></script>
+        <script src="node_modules/flot/jquery.flot.selection.js"></script>
+        <script src="node_modules/flot/jquery.flot.time.js"></script>
+        <script src="node_modules/flot/jquery.flot.pie.js"></script>
+        <script src="node_modules/flot/jquery.flot.stack.js"></script>
+        <script src="node_modules/flot/jquery.flot.crosshair.js"></script>
+        <script src="node_modules/flot/jquery.flot.symbol.js"></script>
+        <script src="node_modules/flot.dashes/jquery.flot.dashes.js"></script>
+        <script src="node_modules/jquery-sparkline/jquery.sparkline.js"></script>
+        <script src="node_modules/bootstrap_calendar/bootstrap_calendar/js/bootstrap_calendar.min.js"></script>
+        <script src="node_modules/bootstrap-select/dist/js/bootstrap-select.min.js"></script>
 
         <!-- page specific js -->
         <script src="js/index.js"></script>

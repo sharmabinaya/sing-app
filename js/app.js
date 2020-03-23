@@ -532,7 +532,7 @@ $(function(){
         if (this.debug){
             console.log("SingApp: "
                     + message
-                    + " - " + arguments.toString().slice(0, 30).split('\n')[0]
+                    + " - " + arguments.callee.caller.toString().slice(0, 30).split('\n')[0]
                     + " - " + this.extractPageName(location.href)
             );
         }
